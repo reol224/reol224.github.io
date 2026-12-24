@@ -365,13 +365,14 @@ a:focus-visible {
   margin: 0;
 }
 
-.komra-shot img {
+.komra-shot img,
+.strawberry-shot img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: left top;
-  background: #fff;
+  background: #1a2226;
 }
 
 .figure-caption {
@@ -572,6 +573,10 @@ a:focus-visible {
   }
 
   .komra-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .strawberry-gallery {
     grid-template-columns: 1fr;
   }
 }

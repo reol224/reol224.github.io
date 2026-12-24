@@ -1,4 +1,5 @@
 import strawberryPlayground from "../assets/projects/strawberry-playground.png";
+import strawberryComparison from "../assets/projects/strawberry-comparison.png";
 import komraAdminDashboard from "../assets/projects/komra-admin-dashboard.png";
 import komraIncidentResponse from "../assets/projects/komra-incident-response.png";
 import { getConfigData } from "../data/configReader";
@@ -6,17 +7,28 @@ import { getConfigData } from "../data/configReader";
 function renderProjectVisual(project, index) {
   if (project["project-visual"] === "strawberry") {
     return (
-      <figure className="project-art">
-        <img
-          className="project-screenshot"
-          src={strawberryPlayground}
-          alt="Strawberry Playground running the expression 2 times (3 plus 4) and returning 14."
-        />
-        <figcaption className="figure-caption">
-          <span>Strawberry Playground</span>
-          <span>Go / WebAssembly</span>
-        </figcaption>
-      </figure>
+      <div className="komra-gallery strawberry-gallery" aria-label="Strawberry screenshots">
+        <figure className="project-art strawberry-shot">
+          <img
+            src={strawberryPlayground}
+            alt="Strawberry Playground running the expression 2 times (3 plus 4) and returning 14"
+          />
+          <figcaption className="figure-caption">
+            <span>Arithmetic example</span>
+            <span>Go / WebAssembly</span>
+          </figcaption>
+        </figure>
+        <figure className="project-art strawberry-shot">
+          <img
+            src={strawberryComparison}
+            alt="Strawberry Playground comparison example showing false and true output"
+          />
+          <figcaption className="figure-caption">
+            <span>Comparison example</span>
+            <span>Interpreter output</span>
+          </figcaption>
+        </figure>
+      </div>
     );
   }
 
