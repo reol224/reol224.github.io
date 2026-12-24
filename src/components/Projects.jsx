@@ -1,4 +1,6 @@
 import strawberryPlayground from "../assets/projects/strawberry-playground.png";
+import komraAdminDashboard from "../assets/projects/komra-admin-dashboard.png";
+import komraIncidentResponse from "../assets/projects/komra-incident-response.png";
 import { getConfigData } from "../data/configReader";
 
 function renderProjectVisual(project, index) {
@@ -43,6 +45,33 @@ function renderProjectVisual(project, index) {
           <span>Migra</span>
         </div>
       </figure>
+    );
+  }
+
+  if (project["project-visual"] === "komra") {
+    return (
+      <div className="komra-gallery" aria-label="Komra screenshots">
+        <figure className="project-art komra-shot">
+          <img
+            src={komraAdminDashboard}
+            alt="Komra administrator dashboard showing endpoints, reported packages, services, findings, and system health"
+          />
+          <figcaption className="figure-caption">
+            <span>Administrator view</span>
+            <span>Inventory &amp; health</span>
+          </figcaption>
+        </figure>
+        <figure className="project-art komra-shot">
+          <img
+            src={komraIncidentResponse}
+            alt="Komra analyst incident response queue showing assigned findings and incident details"
+          />
+          <figcaption className="figure-caption">
+            <span>Analyst view</span>
+            <span>Incident triage</span>
+          </figcaption>
+        </figure>
+      </div>
     );
   }
 

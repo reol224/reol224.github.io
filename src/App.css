@@ -354,6 +354,26 @@ a:focus-visible {
   object-position: left center;
 }
 
+.komra-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 9px;
+}
+
+.komra-gallery .project-art {
+  margin: 0;
+}
+
+.komra-shot img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: left top;
+  background: #fff;
+}
+
 .figure-caption {
   display: flex;
   justify-content: space-between;
@@ -549,6 +569,10 @@ a:focus-visible {
 
   .diagram-step span {
     font-size: 7px;
+  }
+
+  .komra-gallery {
+    grid-template-columns: 1fr;
   }
 }
 

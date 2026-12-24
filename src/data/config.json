@@ -29,8 +29,8 @@
     {
       "project-name": "Komra",
       "project-type": "Security operations",
-      "project-desc": "SOC for SMBs.",
-      "project-note": "Made mostly for self-surveillance and a work-in-progress.",
+      "project-desc": "A security operations platform for small and mid-sized organizations, combining endpoint inventory, vulnerability findings, incident triage, and role-based dashboards.",
+      "project-note": "Built for self-surveillance and ongoing exploration of how vulnerability and endpoint data can support analyst workflows.",
       "project-stack": ["Next.js", "Supabase", "Typescript"],
       "project-source-url": "https://github.com/reol224/Komra",
       "project-visual": "komra"
